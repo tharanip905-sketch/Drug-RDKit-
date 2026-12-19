@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none">
+  <defs>
+    <linearGradient id="dsGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#00E5FF"/>
+    </linearGradient>
+    <filter id="dsGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect x="6" y="6" width="108" height="108" rx="26" fill="#11162E" stroke="url(#dsGrad)" stroke-width="2.5"/>
+  <!-- Benzene hexagon -->
+  <polygon points="60,24 88,40 88,72 60,88 32,72 32,40" stroke="url(#dsGrad)" stroke-width="3.2" fill="rgba(139,92,246,0.12)" filter="url(#dsGlow)"/>
+  <!-- Inner aromatic ring -->
+  <circle cx="60" cy="56" r="15" stroke="#00E5FF" stroke-width="2" stroke-dasharray="5 3" opacity="0.9"/>
+  <!-- Substituent bonds -->
+  <line x1="60" y1="24" x2="60" y2="12" stroke="#00E5FF" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="88" y1="72" x2="99" y2="79" stroke="#8B5CF6" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="32" y1="72" x2="21" y2="79" stroke="#8B5CF6" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Glowing nodes -->
+  <circle cx="60" cy="24" r="4.2" fill="#00E5FF" filter="url(#dsGlow)"/>
+  <circle cx="88" cy="40" r="3.8" fill="#C4B5FD"/>
+  <circle cx="88" cy="72" r="4.2" fill="#8B5CF6" filter="url(#dsGlow)"/>
+  <circle cx="60" cy="88" r="3.8" fill="#00E5FF"/>
+  <circle cx="32" cy="72" r="4.2" fill="#8B5CF6" filter="url(#dsGlow)"/>
+  <circle cx="32" cy="40" r="3.8" fill="#C4B5FD"/>
+  <circle cx="60" cy="56" r="4.5" fill="#F8FAFC"/>
+</svg>

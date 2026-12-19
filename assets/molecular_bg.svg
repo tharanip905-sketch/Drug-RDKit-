@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" fill="none">
+  <defs>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#080B1F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#080B1F" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="180" cy="140" r="160" fill="url(#orb1)"/>
+  <circle cx="620" cy="250" r="180" fill="url(#orb2)"/>
+  <g stroke="#8B5CF6" stroke-opacity="0.28" stroke-width="1.5">
+    <polygon points="150,80 193,105 193,155 150,180 107,155 107,105"/>
+    <polygon points="236,130 279,155 279,205 236,230 193,205 193,155"/>
+    <line x1="279" y1="155" x2="335" y2="122"/>
+    <line x1="150" y1="180" x2="150" y2="238"/>
+  </g>
+  <g stroke="#00E5FF" stroke-opacity="0.28" stroke-width="1.5">
+    <polygon points="600,120 643,145 643,195 600,220 557,195 557,145"/>
+    <polygon points="643,195 686,220 686,270 643,295 600,270 600,220"/>
+    <line x1="557" y1="145" x2="505" y2="115"/>
+  </g>
+  <circle cx="150" cy="80" r="4" fill="#00E5FF" fill-opacity="0.65"/>
+  <circle cx="279" cy="155" r="4" fill="#8B5CF6" fill-opacity="0.75"/>
+  <circle cx="600" cy="120" r="4" fill="#00E5FF" fill-opacity="0.65"/>
+  <circle cx="643" cy="295" r="4" fill="#C4B5FD" fill-opacity="0.65"/>
+</svg>
